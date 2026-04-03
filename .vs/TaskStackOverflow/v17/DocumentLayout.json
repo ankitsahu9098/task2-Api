@@ -1,0 +1,361 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D565B296-335D-4B5F-ACC8-348F62A46A9F}|TaskStackOverflow\\TaskStackOverflow.Web.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskstackoverflow\\endpoints\\usersendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D565B296-335D-4B5F-ACC8-348F62A46A9F}|TaskStackOverflow\\TaskStackOverflow.Web.csproj|solutionrelative:taskstackoverflow\\endpoints\\usersendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E9E5A83-CC04-4E77-B70B-9EF387D3F1A1}|TaskApi.Services\\TaskApi.Services.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E9E5A83-CC04-4E77-B70B-9EF387D3F1A1}|TaskApi.Services\\TaskApi.Services.csproj|solutionrelative:taskapi.services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.core\\requests\\createquestionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|solutionrelative:taskapi.core\\requests\\createquestionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.core\\requests\\createloginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|solutionrelative:taskapi.core\\requests\\createloginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.core\\dtos\\questiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|solutionrelative:taskapi.core\\dtos\\questiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.persistence\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|solutionrelative:taskapi.persistence\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|solutionrelative:taskapi.persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.persistence\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|solutionrelative:taskapi.persistence\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.core\\dtos\\answerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|solutionrelative:taskapi.core\\dtos\\answerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D565B296-335D-4B5F-ACC8-348F62A46A9F}|TaskStackOverflow\\TaskStackOverflow.Web.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskstackoverflow\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D565B296-335D-4B5F-ACC8-348F62A46A9F}|TaskStackOverflow\\TaskStackOverflow.Web.csproj|solutionrelative:taskstackoverflow\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D565B296-335D-4B5F-ACC8-348F62A46A9F}|TaskStackOverflow\\TaskStackOverflow.Web.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskstackoverflow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D565B296-335D-4B5F-ACC8-348F62A46A9F}|TaskStackOverflow\\TaskStackOverflow.Web.csproj|solutionrelative:taskstackoverflow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D565B296-335D-4B5F-ACC8-348F62A46A9F}|TaskStackOverflow\\TaskStackOverflow.Web.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskstackoverflow\\endpoints\\masterendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D565B296-335D-4B5F-ACC8-348F62A46A9F}|TaskStackOverflow\\TaskStackOverflow.Web.csproj|solutionrelative:taskstackoverflow\\endpoints\\masterendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.persistence\\configurations\\userentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|solutionrelative:taskapi.persistence\\configurations\\userentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.persistence\\configurations\\questionentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|solutionrelative:taskapi.persistence\\configurations\\questionentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.persistence\\configurations\\answerentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|solutionrelative:taskapi.persistence\\configurations\\answerentityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.persistence\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|solutionrelative:taskapi.persistence\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.core\\requests\\createanswerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|solutionrelative:taskapi.core\\requests\\createanswerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.persistence\\taskapi.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A78B6B7D-DF5B-40DC-BAB3-F8BD96668C67}|TaskApi.Persistence\\TaskApi.Persistence.csproj|solutionrelative:taskapi.persistence\\taskapi.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.core\\taskapi.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|solutionrelative:taskapi.core\\taskapi.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskapi.core\\requests\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50763611-C328-4FDA-8244-FF06DDFEFD27}|TaskApi.Core\\TaskApi.Core.csproj|solutionrelative:taskapi.core\\requests\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D565B296-335D-4B5F-ACC8-348F62A46A9F}|TaskStackOverflow\\TaskStackOverflow.Web.csproj|c:\\users\\welcome\\source\\repos\\taskstackoverflow\\taskstackoverflow\\taskstackoverflow.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D565B296-335D-4B5F-ACC8-348F62A46A9F}|TaskStackOverflow\\TaskStackOverflow.Web.csproj|solutionrelative:taskstackoverflow\\taskstackoverflow.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Services\\UserService.cs",
+              "RelativeDocumentMoniker": "TaskApi.Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Services\\UserService.cs",
+              "RelativeToolTip": "TaskApi.Services\\UserService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwCsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:05:02.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateLoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Requests\\CreateLoginRequest.cs",
+              "RelativeDocumentMoniker": "TaskApi.Core\\Requests\\CreateLoginRequest.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Requests\\CreateLoginRequest.cs",
+              "RelativeToolTip": "TaskApi.Core\\Requests\\CreateLoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:04:32.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskStackOverflow\\Endpoints\\UsersEndpoints.cs",
+              "RelativeDocumentMoniker": "TaskStackOverflow\\Endpoints\\UsersEndpoints.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskStackOverflow\\Endpoints\\UsersEndpoints.cs",
+              "RelativeToolTip": "TaskStackOverflow\\Endpoints\\UsersEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T07:14:22.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\Question.cs",
+              "RelativeDocumentMoniker": "TaskApi.Persistence\\Question.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\Question.cs",
+              "RelativeToolTip": "TaskApi.Persistence\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T07:45:23.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TaskApi.Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "TaskApi.Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwBAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T06:49:44.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\User.cs",
+              "RelativeDocumentMoniker": "TaskApi.Persistence\\User.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\User.cs",
+              "RelativeToolTip": "TaskApi.Persistence\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T06:50:38.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuestionDto.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Dtos\\QuestionDto.cs",
+              "RelativeDocumentMoniker": "TaskApi.Core\\Dtos\\QuestionDto.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Dtos\\QuestionDto.cs",
+              "RelativeToolTip": "TaskApi.Core\\Dtos\\QuestionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T07:31:56.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateQuestionRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Requests\\CreateQuestionRequest.cs",
+              "RelativeDocumentMoniker": "TaskApi.Core\\Requests\\CreateQuestionRequest.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Requests\\CreateQuestionRequest.cs",
+              "RelativeToolTip": "TaskApi.Core\\Requests\\CreateQuestionRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T07:30:59.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AnswerDto.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Dtos\\AnswerDto.cs",
+              "RelativeDocumentMoniker": "TaskApi.Core\\Dtos\\AnswerDto.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Dtos\\AnswerDto.cs",
+              "RelativeToolTip": "TaskApi.Core\\Dtos\\AnswerDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T09:01:44.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskStackOverflow\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskStackOverflow\\appsettings.json",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskStackOverflow\\appsettings.json",
+              "RelativeToolTip": "TaskStackOverflow\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-03T07:07:01.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskStackOverflow\\Program.cs",
+              "RelativeDocumentMoniker": "TaskStackOverflow\\Program.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskStackOverflow\\Program.cs",
+              "RelativeToolTip": "TaskStackOverflow\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T06:48:05.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MasterEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskStackOverflow\\Endpoints\\MasterEndpoints.cs",
+              "RelativeDocumentMoniker": "TaskStackOverflow\\Endpoints\\MasterEndpoints.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskStackOverflow\\Endpoints\\MasterEndpoints.cs",
+              "RelativeToolTip": "TaskStackOverflow\\Endpoints\\MasterEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T07:14:44.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserEntityConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\Configurations\\UserEntityConfiguration.cs",
+              "RelativeDocumentMoniker": "TaskApi.Persistence\\Configurations\\UserEntityConfiguration.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\Configurations\\UserEntityConfiguration.cs",
+              "RelativeToolTip": "TaskApi.Persistence\\Configurations\\UserEntityConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T06:53:21.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QuestionEntityConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\Configurations\\QuestionEntityConfiguration.cs",
+              "RelativeDocumentMoniker": "TaskApi.Persistence\\Configurations\\QuestionEntityConfiguration.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\Configurations\\QuestionEntityConfiguration.cs",
+              "RelativeToolTip": "TaskApi.Persistence\\Configurations\\QuestionEntityConfiguration.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T09:34:22.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AnswerEntityConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\Configurations\\AnswerEntityConfiguration.cs",
+              "RelativeDocumentMoniker": "TaskApi.Persistence\\Configurations\\AnswerEntityConfiguration.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\Configurations\\AnswerEntityConfiguration.cs",
+              "RelativeToolTip": "TaskApi.Persistence\\Configurations\\AnswerEntityConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T09:34:49.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Answer.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\Answer.cs",
+              "RelativeDocumentMoniker": "TaskApi.Persistence\\Answer.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\Answer.cs",
+              "RelativeToolTip": "TaskApi.Persistence\\Answer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T09:26:29.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateAnswerRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Requests\\CreateAnswerRequest.cs",
+              "RelativeDocumentMoniker": "TaskApi.Core\\Requests\\CreateAnswerRequest.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Requests\\CreateAnswerRequest.cs",
+              "RelativeToolTip": "TaskApi.Core\\Requests\\CreateAnswerRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T09:22:14.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TaskApi.Persistence.csproj",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\TaskApi.Persistence.csproj",
+              "RelativeDocumentMoniker": "TaskApi.Persistence\\TaskApi.Persistence.csproj",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Persistence\\TaskApi.Persistence.csproj",
+              "RelativeToolTip": "TaskApi.Persistence\\TaskApi.Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-03T06:49:27.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TaskApi.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\TaskApi.Core.csproj",
+              "RelativeDocumentMoniker": "TaskApi.Core\\TaskApi.Core.csproj",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\TaskApi.Core.csproj",
+              "RelativeToolTip": "TaskApi.Core\\TaskApi.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-03T07:25:21.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateUserRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Requests\\CreateUserRequest.cs",
+              "RelativeDocumentMoniker": "TaskApi.Core\\Requests\\CreateUserRequest.cs",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskApi.Core\\Requests\\CreateUserRequest.cs",
+              "RelativeToolTip": "TaskApi.Core\\Requests\\CreateUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T07:37:59.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TaskStackOverflow.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskStackOverflow\\TaskStackOverflow.Web.csproj",
+              "RelativeDocumentMoniker": "TaskStackOverflow\\TaskStackOverflow.Web.csproj",
+              "ToolTip": "C:\\Users\\Welcome\\source\\repos\\TaskStackOverflow\\TaskStackOverflow\\TaskStackOverflow.Web.csproj",
+              "RelativeToolTip": "TaskStackOverflow\\TaskStackOverflow.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-03T06:42:41.717Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

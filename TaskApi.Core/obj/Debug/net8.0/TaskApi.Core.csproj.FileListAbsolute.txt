@@ -1,0 +1,12 @@
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\bin\Debug\net8.0\TaskApi.Core.deps.json
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\bin\Debug\net8.0\TaskApi.Core.dll
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\bin\Debug\net8.0\TaskApi.Core.pdb
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\obj\Debug\net8.0\TaskApi.Core.csproj.AssemblyReference.cache
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\obj\Debug\net8.0\TaskApi.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\obj\Debug\net8.0\TaskApi.Core.AssemblyInfoInputs.cache
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\obj\Debug\net8.0\TaskApi.Core.AssemblyInfo.cs
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\obj\Debug\net8.0\TaskApi.Core.csproj.CoreCompileInputs.cache
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\obj\Debug\net8.0\TaskApi.Core.dll
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\obj\Debug\net8.0\refint\TaskApi.Core.dll
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\obj\Debug\net8.0\TaskApi.Core.pdb
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Core\obj\Debug\net8.0\ref\TaskApi.Core.dll

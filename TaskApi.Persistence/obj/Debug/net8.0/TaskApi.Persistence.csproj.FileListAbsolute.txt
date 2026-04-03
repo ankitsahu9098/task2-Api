@@ -1,0 +1,14 @@
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\bin\Debug\net8.0\TaskApi.Persistence.deps.json
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\bin\Debug\net8.0\TaskApi.Persistence.runtimeconfig.json
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\bin\Debug\net8.0\TaskApi.Persistence.dll
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\bin\Debug\net8.0\TaskApi.Persistence.pdb
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\obj\Debug\net8.0\TaskApi.Persistence.csproj.AssemblyReference.cache
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\obj\Debug\net8.0\TaskApi.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\obj\Debug\net8.0\TaskApi.Persistence.AssemblyInfoInputs.cache
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\obj\Debug\net8.0\TaskApi.Persistence.AssemblyInfo.cs
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\obj\Debug\net8.0\TaskApi.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\obj\Debug\net8.0\TaskApi.Persistence.dll
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\obj\Debug\net8.0\refint\TaskApi.Persistence.dll
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\obj\Debug\net8.0\TaskApi.Persistence.pdb
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\obj\Debug\net8.0\TaskApi.Persistence.genruntimeconfig.cache
+C:\Users\Welcome\source\repos\TaskStackOverflow\TaskApi.Persistence\obj\Debug\net8.0\ref\TaskApi.Persistence.dll
